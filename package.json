@@ -1,0 +1,8 @@
+{
+  "name": "industry-dev",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": { "build": "python3 tools/build.py", "test": "node tests/run.mjs", "formats": "python3 tools/formats.py" },
+  "devDependencies": { "@mercuryworkshop/wisp-js": "^0.4.1", "playwright": "^1.50.0" }
+}

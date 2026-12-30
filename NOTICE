@@ -1,0 +1,16 @@
+Industry
+https://github.com/f1okc/Industry
+
+A modified version of GUST, https://github.com/nautilus-os/GUST
+by Nautilus Labs: dinguschan, lanefiedler (CompactAIOfficial), x8rr, jaysyrk,
+CJTG999, Jacob and contributors. Licensed under the GNU AGPL v3.0.
+Based on commit 5e4619750ddb06948216c98d269bc01a78fa9518, modified from 2026-12-30 on.
+Changes are listed in CHANGES.md and, line by line, in src/patches.py.
+
+Also included:
+  libcurl.js, ading2210 and contributors
+  Wisp protocol client, Mercury Workshop
+  acorn, Marijn Haverbeke and contributors, MIT
+  Font Awesome Free 7, Fonticons, Inc. Icons CC BY 4.0, fonts SIL OFL 1.1, code MIT (subset)
+  Big Shoulders Display, Barlow and IBM Plex Mono, SIL OFL 1.1 (Latin subsets)
+  iso-639-1, Meikidd, MIT

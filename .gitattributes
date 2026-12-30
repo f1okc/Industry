@@ -1,0 +1,3 @@
+index.html linguist-generated -diff
+dist/* linguist-generated -diff
+vendor/** linguist-vendored -diff
